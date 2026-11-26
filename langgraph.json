@@ -1,0 +1,6 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "travel": "./app/studio.py:graph"
+  }
+}

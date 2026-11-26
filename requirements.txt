@@ -1,0 +1,15 @@
+pypdf
+sentence-transformers
+fastembed
+qdrant-client
+langgraph
+langgraph-cli[inmem]
+ollama
+httpx
+fastapi
+uvicorn
+pydantic
+pytest
+tokenizers
+numpy
+torch

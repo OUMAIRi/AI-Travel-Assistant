@@ -1,0 +1,8 @@
+/models/
+/.venv/
+__pycache__/
+.pytest_cache/
+/data/processed/
+/data/qdrant/
+*.zip
+/.langgraph_api/
